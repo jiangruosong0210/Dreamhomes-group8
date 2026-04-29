@@ -263,6 +263,7 @@ CREATE TABLE appointments (
            ON DELETE RESTRICT,
        CHECK (status IN ('scheduled', 'completed', 'canceled'))
 );
+
 CREATE TABLE property_appointments (
        appointment_id INT NOT NULL,
        property_id INT NOT NULL,
